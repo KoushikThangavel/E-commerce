@@ -56,11 +56,10 @@ export default function Navbar() {
   }
 
   const navLinks = [
-    { to: '/shop', label: 'Shop' },
-    { to: '/custom', label: 'Custom Print' },
-    { to: '/about', label: 'About' },
-  ]
-
+  { to: '/about', label: 'About' },
+  { to: '/shop', label: 'Shop' },
+  { to: '/custom', label: 'Custom Print' },
+]
   return (
     <header
       style={{
